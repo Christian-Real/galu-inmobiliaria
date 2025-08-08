@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galu Inmobiliaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/decoracion.css">
+    <link rel="stylesheet" href="css/responsive-mejorado.css">
+    <link rel="stylesheet" href="css/redes_sociales.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <section class="header-superior">
+        </section>
+
+        <section class="header-inferior">
+            <div class="logo-container">
+                <div class="logo-content">
+                    <img src="img/toWEBP/Captura de pantalla 2025-07-05 112241.webp" alt="Logo Galu Inmobiliaria" class="logo-image">
+                </div>
+            </div>
+
+            <nav class="navbar">
+                <div class="menu-toggle" onclick="toggleMenu(this)"></div>
+
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="#">INICIO</a></li>
+                        <li><a href="#">PROYECTOS</a></li>
+                        <li><a href="#">LOTES</a></li>
+                        <li><a href="#">TERRENOS</a></li>
+                        <li><a href="#">CASA</a></li>
+                        <li><a href="#">NOSOTROS</a></li>
+                        <li><a href="#">INVERSIONISTAS</a></li>
+                        <li><a href="#">LEGAL</a></li>
+                    </ul>
+                    <a href="https://wa.link/5bu66b" class="btn-contact">CONTÁCTANOS</a>
+                </div>
+            </nav>
+        </section>
+    </header>
+
+    <main id="inicio" class="hero-contain">
+        <section class="hero-content" style="background-image: url('img/toWEBP/DJI_0356.webp');">
+            <div>
+                <div class="hero-text-primary">
+                    <h1 class="hero-inicio">ENCONTRAMOS</h1>
+                    <p class="hero-final">TU ESPACIO IDEAL</p>
+                </div>
+                <div class="hero-text-secundary">
+                    <span class="hero-izquierda">INVIERTE</span><span class="hero-derecha">SEGURO</span>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature-item">
+                    <img src="img/toWEBP/agua.webp" alt="Agua">
+                    <span>AGUA</span>
+                </div>
+                <div class="feature-item">
+                    <img src="img/toWEBP/luz.webp" alt="Luz">
+                    <span>LUZ</span>
+                </div>
+                <div class="feature-item">
+                    <img src="img/toWEBP/desague.webp" alt="Desague">
+                    <span>DESAGUE</span>
+                </div>
+            </div>
+            <div class="invest-secure-button bottom-button">
+                <span>INVIERTE SEGURO</span>
+            </div>
+        </section>
+    </main>
+
+    <section class="hero-doble-color">
+        <div class="hero-color-left"></div>
+        <div class="hero-color-right">
+            <p><span>GESTIÓN</span> | <span>CORRETAJE</span> | <span>ASESORÍA</span></p>
+        </div>
+    </section>
+    <div class="linea"></div>
+
+    <section id="formulario" class="hero-text-2">
+        <div class="titulo-container">
+            <h2 class="titulo-linea1">NO LO PIENSES</h2>
+            <h2 class="titulo-linea2">TE LO MERECES</h2>
+        </div>
+        <img class="hero-background-img" src="img/toWEBP/Proyecto nuevo_1.webp" alt="Familia en colina soleada">
+        <div class="formulario-container">
+            <div class="formulario-header">
+                <h2>QUIERO RECIBIR INFORMACION</h2>
+            </div>
+            <form class="formulario-fields" method="POST" action="/enviar-informacion">
+                <div class="input-group">
+                    <input type="text" id="nombre-apellido" name="nombre_apellido" placeholder="NOMBRES Y APELLIDOS*" required value="">
+                    </div>
+                <div class="input-group">
+                    <input type="text" id="dni" name="dni" placeholder="DNI*" required value="">
+                    </div>
+                <div class="input-group">
+                    <input type="text" id="celular" name="celular" placeholder="CELULAR*" required value="">
+                    </div>
+                <div class="input-group">
+                    <input type="email" id="correo" name="correo" placeholder="CORREO ELECTRONICO*" required value="">
+                    </div>
+                <div class="input-group-label">
+                    <select id="ubicacion" name="ubicacion" required>
+                        <option value="">Selecciona un Departamento*</option>
+                        <option value="Amazonas">Amazonas</option>
+                        <option value="Áncash">Áncash</option>
+                        <option value="Apurímac">Apurímac</option>
+                        <option value="Arequipa">Arequipa</option>
+                        <option value="Ayacucho">Ayacucho</option>
+                        <option value="Cajamarca">Cajamarca</option>
+                        <option value="Callao">Callao</option>
+                        <option value="Cusco">Cusco</option>
+                        <option value="Huancavelica">Huancavelica</option>
+                        <option value="Huánuco">Huánuco</option>
+                        <option value="Ica">Ica</option>
+                        <option value="Junín">Junín</option>
+                        <option value="La Libertad">La Libertad</option>
+                        <option value="Lambayeque">Lambayeque</option>
+                        <option value="Lima">Lima</option>
+                        <option value="Loreto">Loreto</option>
+                        <option value="Madre de Dios">Madre de Dios</option>
+                        <option value="Moquegua">Moquegua</option>
+                        <option value="Pasco">Pasco</option>
+                        <option value="Piura">Piura</option>
+                        <option value="Puno">Puno</option>
+                        <option value="San Martín">San Martín</option>
+                        <option value="Tacna">Tacna</option>
+                        <option value="Tumbes">Tumbes</option>
+                        <option value="Ucayali">Ucayali</option>
+                    </select>
+                    </div>
+                <button type="submit" class="formulario-boton">ENVIAR</button>
+            </form>
+        </div>
+    </section>
+    <div id="modal-gracias" class="modal-agradecimiento" style="display:none;">
+        <div class="modal-contenido">
+            <h3>Gracias por registrarte en el formulario</h3>
+        </div>
+    </div>
+    <div id="assesores" class="hero-text-terciari">
+        <span class="heri-derecha">NUESTROS </span><span class="heri-izquierda">ASESORES </span><span class="heri-derecha">TE INSPIRAN</span>
+    </div>
+    <section class="slider-clientes">
+        <div class="slider-cuadro">
+            <div class="slider-cuadrito">
+                <img src="img/acesores/IMG_9316.webp" alt="Familia feliz en su nuevo hogar, testimonio de éxito con Galu Inmobiliaria">
+                <div class="slider-text-general">
+                    <h3>JHON MANTARI</h3>
+                    <p>Transformando terrenos en oportunidades.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/acesores/IMG_9295.webp" alt="Imagen 2">
+                <div class="slider-text-general">
+                    <h3>KEVIN TORRES</h3>
+                    <p>Comprometido con tu inversión.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/acesores/IMG_8931.webp" alt="Imagen 3">
+                <div class="slider-text-general">
+                    <h3>NATY CLEMENTE</h3>
+                    <p>Tu futuro empieza con un lote.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/acesores/IMG_9306.webp" alt="Imagen 4">
+                <div class="slider-text-general">
+                    <h3>JESUS TORRES</h3>
+                    <p>Experiencia y resultados en cada proyecto.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/acesores/IMG_8951.webp" alt="Imagen 5">
+                <div class="slider-text-general">
+                    <h3>YUDITH ROJAS</h3>
+                    <p>Conectando personas con su lugar ideal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="imagenes-horizontal-container">
+        <div class="hero-text-quinto">
+            <spam class="heri-derecha">NUESTROS </spam><span class="heri-izquierda">PROYECTOS </span><span class="heri-derecha">MAS CREATIVOS</span>
+        </div>
+        <div class="card card-1">
+            <div class="top-image top-image-1">
+                <div class="hover-image hover-image-1"></div>
+                <div class="tag">DESDE 150 m²</div>
+            </div>
+            <div class="bottom-section">
+                <a href="html/caporala.html">
+                    <button>INFORMACION</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card card-2">
+            <div class="top-image top-image-2">
+                <div class="hover-image hover-image-2"></div>
+                <div class="tag">DESDE 150 m²</div>
+            </div>
+            <div class="bottom-section">
+                <a href="html/oasis-residencial.html">
+                    <button>INFORMACION</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card card-3">
+            <div class="top-image top-image-3">
+                <div class="hover-image hover-image-3"></div>
+                <div class="tag">DESDE 150 m²</div>
+            </div>
+            <div class="bottom-section">
+                <a href="html/nueva-ocucaje.html">
+                    <button>INFORMACION</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="clientes" class="hero-text-cliente">
+        <span class="heri-derecha">NUESTROS </span><span class="heri-izquierda">CLIENTES </span><span class="heri-derecha">OPINAN</span>
+    </div>
+    <section class="slider-clientes">
+        <div class="slider-cuadro">
+            <div class="slider-cuadrito">
+                <img src="img/WhatsApp Image 2025-07-04 at 11.20.27 AM (1).jpeg" alt="Familia feliz en su nuevo hogar, testimonio de éxito con Galu Inmobiliaria">
+                <div class="slider-text-general">
+                    <h3>MARIANA GARCIA</h3>
+                    <p>Me encanto aparte de un buen servicio tiene grandes oportunidades.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/WhatsApp Image 2025-07-04 at 11.20.29 AM.jpeg" alt="Familia feliz en su nuevo hogar, testimonio de éxito con Galu Inmobiliaria">
+                <div class="slider-text-general">
+                    <h3>PEDRO RUIZ</h3>
+                    <p>La atención al cliente es excepcional y tienen una variedad de propiedades impresionante.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/WhatsApp Image 2025-07-04 at 11.20.29 AM.jpeg" alt="Familia feliz en su nuevo hogar, testimonio de éxito con Galu Inmobiliaria">
+                <div class="slider-text-general">
+                    <h3>ANA LÓPEZ</h3>
+                    <p>Encontré el lugar perfecto para mí y mi familia. El equipo es muy profesional y te acompaña en todo el proceso.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/WhatsApp Image 2025-07-04 at 11.20.29 AM.jpeg" alt="Familia feliz en su nuevo hogar, testimonio de éxito con Galu Inmobiliaria">
+                <div class="slider-text-general">
+                    <h3>CARLOS SOTO</h3>
+                    <p>Una experiencia 10 de 10. Son eficientes, transparentes y realmente se preocupan por sus clientes.</p>
+                </div>
+            </div>
+            <div class="slider-cuadrito">
+                <img src="img/WhatsApp Image 2025-07-04 at 11.20.29 AM.jpeg" alt="Familia feliz en su nuevo hogar, testimonio de éxito con Galu Inmobiliaria">
+                <div class="slider-text-general">
+                    <h3>JAVIER DÍAZ</h3>
+                    <p>Me ayudaron a encontrar una excelente inversión. Son muy conocedores del mercado y su asesoría es de primera.</p>
+                </div>
+            </div>
+
+            <div class="slider-cuadrito">
+                <img src="img/WhatsApp Image 2025-07-04 at 11.20.27 AM (1).jpeg" alt="Familia feliz en su nuevo hogar, testimonio de éxito con Galu Inmobiliaria">
+                <div class="slider-text-general">
+                    <h3>SOFÍA RAMÍREZ</h3>
+                    <p>Todo el proceso de compra fue increíblemente fluido. Siempre estuvieron disponibles para responder mis preguntas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="imagenes-horizontal-container"></section>
+
+    <section id="videos" class="Videos">
+        <div class="titulo-video-h1">
+            <h3 class="titulo-video-1">PROYECTOS INNOVADORES</h3>
+        </div>
+        <div class="titulo-video-h2">
+            <h3 class="titulo-video-2">¡QUE INSPIRAN A OTROS!</h3>
+        </div>
+    </section>
+    <section class="video-post">
+    <!-- Bloque 1 -->
+    <div class="titulo-morado-izq">
+      <h3>CAPORALA</h3>
+    </div>
+    <div class="zigzag-row">
+      <div class="text-content">
+        <h2>Empresa inmobiliaria</h2>
+        <p>Una empresa inmobiliaria es una entidad que se dedica a intermediar, gestionar, desarrollar o comercializar bienes inmuebles, como terrenos, casas, departamentos, oficinas, locales comerciales o edificios.</p>
+      </div>
+      <video autoplay loop muted playsinline>
+        <source src="video/Vídeo de ríos gratis sin copyright 1  Paisaje  Piedra  Naturaleza - Pixabay.mp4" type="video/mp4" />
+        Tu navegador no soporta el video.
+      </video>
+    </div>
+
+    <!-- Bloque 2 -->
+    <div class="titulo-morado-der">
+      <h3>NUEVA OCUCAJE</h3>
+    </div>
+    <div class="zigzag-row reverse">
+        <div class="text-content">
+        <h2>Te ayudamos a encontrar tu hogar</h2>
+        <p>Caporala se compromete contigo para hacer realidad el sueño de tener una vivienda propia, segura y confiable.</p>
+      </div>
+      <video autoplay loop muted playsinline>
+        <source src="video/30 Segundos  Paisaje  Cascada  Sonidos de Pajaritos Agua  Parque  4K  Agua  Relax.mp4" type="video/mp4" />
+        Tu navegador no soporta el video.
+      </video>
+      
+    </div>
+
+    <!-- Bloque 3 -->
+    <div class="titulo-morado-izq">
+      <h3>OASIS RESIDENCIAL</h3>
+    </div>
+    <div class="zigzag-row">
+      <div class="text-content">
+        <h2>Confianza y experiencia</h2>
+        <p>Más de 10 años de experiencia avalan nuestro compromiso con la excelencia en el sector inmobiliario.</p>
+      </div>
+      <video autoplay loop muted playsinline>
+        <source src="video/videos cortos    10 segundos.mp4" type="video/mp4" />
+        Tu navegador no soporta el video.
+      </video>
+    </div>
+
+  </section>
+
+   
+
+    <footer id="contactanos" class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column branding-column">
+                <div class="footer-logo">
+                    <img src="img/Copy-of-Manual-de-marca-Galu-para-Canva.aiaaaaa-_2_.webp" alt="Galu Inmobiliaria Logo">
+                    <div class="footer-logo-text-group">
+                    </div>
+                </div>
+                <p class="slogan">"Tu espacio ideal a tu alcance"</p>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Urb. Los Álamos, Ica, Perú</p>
+                    <p><i class="fas fa-phone-alt"></i> +51 913 057 356</p>
+                    <p><i class="fas fa-envelope"></i> info@galuinmobiliaria.com</p>
+                </div>
+            </div>
+
+            <div class="footer-column nav-column">
+                <h3>Secciones</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#formulario">Formulario</a></li>
+                    <li><a href="#assesores">Assesores</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#clientes">Polemicas</a></li>
+                    <li><a href="#videos">Inmobiliaria</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column properties-column">
+                <h3>Propiedades</h3>
+                <ul>
+                    <li>Casas en Venta</li>
+                    <li>Departamentos</li>
+                    <li>Alquileres</li>
+                    <li>Proyectos Nuevos</li>
+                    <li>Terrenos</li>
+                </ul>
+            </div>
+
+            <div class="footer-column legal-social-column">
+                <div class="legal-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li>Aviso Legal</li>
+                        <li>Política de Privacidad</li>
+                        <li>Términos y Condiciones</li>
+                        <li>Cookies</li>
+                    </ul>
+                </div>
+                <div class="social-links">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/galuinmobiliariaica?mibextid=..." target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/galuinmobiliaria/?igsh=..." target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@galuinmobiliaria?_t=..." target="_blank" aria-label="tiktok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@galuinmobiliaria1106" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="current-year"></span> GALU Inmobiliaria. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script>
+        function toggleMenu(toggleButton) {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+            toggleButton.classList.toggle('open');
+        }
+
+        document.addEventListener('click', function(e) {
+            const nav = document.querySelector('.nav-links');
+            const toggleBtn = document.querySelector('.menu-toggle');
+            if (!nav.contains(e.target) && !toggleBtn.contains(e.target)) {
+                nav.classList.remove('active');
+                toggleBtn.classList.remove('open');
+            }
+        });
+
+        // Script para mostrar el modal de agradecimiento si la URL tiene un indicador de éxito
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('success') === 'true') {
+                const modal = document.getElementById('modal-gracias');
+                if (modal) {
+                    modal.style.display = 'block';
+                    setTimeout(() => {
+                        modal.style.display = 'none';
+                    }, 5000); // Oculta el modal después de 5 segundos
+                }
+            }
+        });
+
+        // Script para actualizar el año en el footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <script src="../js/funcion.js"></script>
+</body>
+</html>

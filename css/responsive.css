@@ -1,0 +1,768 @@
+
+/* --- Redes Sociales flotantes --- */
+.redes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+    position: static; /* Por defecto estático en móviles */
+    z-index: 999;
+}
+
+.redes a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.redes a img {
+    width: 25px;
+    height: 25px;
+}
+
+/* --- Header y Navbar (mobile-first) --- */
+.header-inferior .container {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.logo-container {
+    width: 100px;
+    height: auto;
+    margin-top: 0;
+}
+
+.logo-image {
+    height: 65px;
+}
+
+.navbar {
+    flex-direction: column;
+    gap: 8px;
+}
+
+.navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-contact {
+    margin: 10px 0;
+    padding: 8px 15px;
+    font-size: 0.85em;
+    width: 90%;
+    text-align: center;
+}
+
+/* --- Hero (mobile-first) --- */
+.hero-text-primary,
+.hero-text-secundary {
+    padding: 15px;
+    max-width: 95%;
+}
+
+.hero-inicio {
+    font-size: 2em;
+}
+
+.hero-final {
+    font-size: 1em;
+}
+
+.hero-izquierda,
+.hero-derecha {
+    font-size: 1.5em; /* Ajuste para que se vean bien en móviles */
+}
+
+.features {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.feature-item {
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+}
+
+.bottom-button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* --- Formularios y Zigzag (mobile-first) --- */
+.formulario-container {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.formulario-header,
+.formulario-boton {
+    font-size: 1em;
+}
+
+.zigzag-row,
+.zigzag-row.reverse {
+    flex-direction: column;
+    text-align: center;
+}
+
+.zigzag-row .text-content {
+    padding: 10px;
+}
+
+.zigzag-row video {
+    width: 100%;
+    height: auto;
+}
+
+/* --- Slider (mobile-first) --- */
+.slider-container,
+.slider-clientes {
+    width: 100%;
+    padding: 10px;
+    margin: 20px auto;
+}
+
+.slider-item,
+.slider-cuadrito {
+    width: 90%;
+    height: auto;
+}
+
+.slider-text-overlay,
+.slider-text-general {
+    position: relative;
+    transform: none;
+    padding: 15px;
+    width: 100%;
+}
+
+.titulo-morado-izq,
+.titulo-morado-der {
+    font-size: 1.2em;
+    width: 90%;
+    text-align: center;
+}
+
+/* ========================================================== */
+/* === Estilos para Tablet (desde 481px hasta 768px) === */
+/* ========================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+    /* --- Redes Sociales --- */
+    .redes {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        flex-direction: column-reverse;
+        width: auto;
+    }
+
+    .redes a {
+        width: 50px;
+        height: 50px;
+    }
+
+    .redes a img {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* --- Hero --- */
+    .hero-inicio {
+        font-size: 2.8em;
+    }
+
+    .hero-final {
+        font-size: 1.5em;
+    }
+}
+
+
+/* ========================================================== */
+/* === Estilos para Desktop (desde 769px) === */
+/* ========================================================== */
+@media (min-width: 769px) {
+    /* --- Redes Sociales --- */
+    .redes {
+        position: fixed;
+        right: 40px;
+        bottom: 40px;
+        flex-direction: column-reverse;
+        width: auto;
+    }
+
+    .redes a {
+        width: 60px;
+        height: 60px;
+    }
+
+    .redes a img {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* --- Header y Navbar --- */
+    .header-inferior .container {
+        flex-direction: row;
+        align-items: center;
+        gap: 0;
+    }
+
+    .navbar {
+        flex-direction: row;
+        align-items: center;
+        flex-grow: 1;
+        justify-content: flex-end;
+    }
+
+    .navbar ul {
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .btn-contact {
+        margin-left: 40px;
+        padding: 12px 25px;
+        font-size: 1em;
+        width: auto;
+    }
+
+    .logo-container {
+        width: 140px;
+        height: 80px;
+        margin-top: -75px;
+    }
+
+    .logo-image {
+        height: 240px;
+    }
+
+    /* --- Hero --- */
+    .hero-text-primary,
+    .hero-text-secundary {
+        padding: 20px 50px;
+        max-width: 800px;
+    }
+
+    .hero-inicio {
+        font-size: 3.5em;
+    }
+
+    .hero-final {
+        font-size: 1.8em;
+    }
+
+    .hero-izquierda,
+    .hero-derecha {
+        font-size: 2.3em;
+    }
+
+    .features {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .feature-item {
+        width: auto;
+    }
+
+    .bottom-button {
+        width: auto;
+    }
+
+    /* --- Zigzag --- */
+    .zigzag-row,
+    .zigzag-row.reverse {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .zigzag-row.reverse {
+        flex-direction: row-reverse;
+    }
+
+    .zigzag-row video {
+        width: 50%;
+    }
+
+    /* --- Títulos --- */
+    .titulo-morado-izq,
+    .titulo-morado-der {
+        font-size: 1.5em;
+        width: auto;
+    }
+}
+
+/* ========================================================== */
+/* === Estilos para pantallas grandes (1600px o más) === */
+/* ========================================================== */
+@media (min-width: 1600px) {
+    .container {
+        max-width: 1600px;
+        padding: 0 40px;
+    }
+
+    .slider-container,
+    .slider-clientes {
+        max-width: 1600px;
+        padding: 30px;
+    }
+
+    .slider-item,
+    .slider-cuadrito {
+        width: 420px;
+        height: 480px;
+    }
+
+    .btn-contact {
+        font-size: 1.2em;
+        padding: 15px 35px;
+    }
+
+    .hero-inicio {
+        font-size: 4em;
+    }
+
+    .hero-final {
+        font-size: 2em;
+    }
+}
+
+/*responsive header*/
+
+/* --- Header --- */
+.main-header {
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    background-color: var(--white-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.header-superior {
+    display: none; /* Ocultamos la sección superior en móviles para ahorrar espacio */
+}
+
+.header-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.logo-container {
+    position: static; /* Quitamos el posicionamiento absoluto en móviles */
+    width: 100px;
+    height: auto;
+    margin: 0;
+    z-index: 5;
+}
+
+.logo-content {
+    position: static;
+    width: 100%;
+    left: auto;
+    right: auto;
+}
+
+.logo-image {
+    height: 60px; /* Tamaño más pequeño para el logo en móviles */
+    object-fit: contain;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+}
+
+/* Estilos para el botón del menú hamburguesa */
+.menu-toggle {
+    width: 30px;
+    height: 25px;
+    position: relative;
+    cursor: pointer;
+    z-index: 200;
+}
+
+.menu-toggle::before,
+.menu-toggle::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: var(--dark-color);
+    transition: all 0.3s ease;
+}
+
+.menu-toggle::before {
+    top: 0;
+}
+
+.menu-toggle::after {
+    bottom: 0;
+}
+
+.menu-toggle.active::before {
+    transform: rotate(45deg);
+    top: 11px;
+}
+
+.menu-toggle.active::after {
+    transform: rotate(-45deg);
+    bottom: 11px;
+}
+
+.menu-toggle.active {
+    background: transparent;
+}
+
+/* Estilos para los enlaces de navegación */
+.nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%; /* Oculto por defecto */
+    width: 70%;
+    height: 100vh;
+    background-color: var(--white-color);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+    transition: right 0.3s ease;
+    display: flex;
+    gap: 20px;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 150;
+    text-align: center;
+}
+
+.nav-links.active {
+    right: 0; /* Muestra el menú cuando está activo */
+}
+
+.nav-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.nav-links li {
+    width: 100%;
+}
+
+.nav-links li a,
+.btn-contact {
+    display: block;
+    width: 90%;
+    margin: 0 auto;
+    padding: 15px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--text-color);
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-contact {
+    background-color: var(--nombre-color);
+    color: var(--white-color) !important;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    text-align: center;
+}
+
+/* --- Main content (Hero) --- */
+.hero-contain {
+    padding-top: 70px; /* Ajuste para el header fijo */
+}
+
+.hero-content {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--white-color);
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.hero-text-primary {
+    padding: 20px;
+    max-width: 95%;
+    text-align: center;
+    background-image: none; /* Elimina la imagen de fondo en móviles para mejor rendimiento */
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+}
+
+.hero-inicio {
+    font-size: 2.5em; /* Tamaño más pequeño en móviles */
+    margin-bottom: 5px;
+}
+
+.hero-final {
+    font-size: 1.2em; /* Tamaño más pequeño en móviles */
+    margin-top: 0;
+}
+
+.hero-text-secundary {
+    padding: 15px;
+    max-width: 95%;
+    background-color: rgba(255, 255, 255, 0.938);
+    display: flex;
+    flex-direction: column; /* Apila el texto en móviles */
+    gap: 5px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.hero-izquierda,
+.hero-derecha {
+    font-size: 1.8em; /* Tamaño ajustado para móviles */
+}
+
+.features {
+    display: flex;
+    flex-direction: column; /* Apila los ítems en móviles */
+    gap: 15px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.feature-item {
+    width: 90%;
+    margin: 0 auto;
+    padding: 15px;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.feature-item img {
+    width: 40px;
+    height: 40px;
+}
+
+.bottom-button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 90%;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1em;
+}
+@media (min-width: 768px) {
+    /* --- Header --- */
+    .header-superior {
+        display: block; /* Muestra la sección superior en desktop */
+    }
+
+    .header-inferior {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1px 40px 3px 40px;
+    }
+
+    .logo-container {
+        position: relative;
+        width: 140px;
+        height: 80px;
+        margin-top: -75px;
+    }
+
+    .logo-content {
+        position: absolute;
+        top: -15px;
+        width: 165%;
+    }
+
+    .logo-image {
+        height: 240px;
+    }
+
+    .navbar {
+        display: flex;
+        flex-grow: 1;
+        justify-content: flex-end;
+        margin-right: -5px;
+    }
+
+    .menu-toggle {
+        display: none; /* Oculta el menú hamburguesa en desktop */
+    }
+
+    .nav-links {
+        position: static;
+        flex-direction: row;
+        width: auto;
+        height: auto;
+        background: none;
+        box-shadow: none;
+        gap: 25px;
+        padding-top: 0;
+        align-items: center;
+    }
+
+    .nav-links ul {
+        flex-direction: row;
+    }
+
+    .nav-links li a {
+        display: inline;
+        width: auto;
+        padding: 5px 0;
+        font-size: 1.05em;
+        border-bottom: none;
+        margin: 0;
+    }
+    
+    .btn-contact {
+        display: inline-block;
+        width: auto;
+        padding: 12px 25px;
+        margin-left: 40px;
+    }
+    
+    /* --- Main content (Hero) --- */
+    .hero-contain {
+        padding-top: 100px;
+    }
+
+    .hero-text-primary {
+        background-image: url('img/toWEBP/Proyecto nuevo.webp');
+        padding: 30px 118px;
+        max-width: 800px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .hero-inicio {
+        font-size: 3em;
+    }
+
+    .hero-final {
+        font-size: 1.5em;
+    }
+    
+    .hero-text-secundary {
+        padding: 20px 50px;
+        max-width: 450px;
+        flex-direction: row;
+        gap: 10px;
+    }
+    
+    .hero-izquierda,
+    .hero-derecha {
+        font-size: 2.3em;
+    }
+
+    .features {
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .feature-item {
+        width: auto;
+    }
+
+    .bottom-button {
+        width: auto;
+        padding: 15px 30px;
+    }
+}
+@media (max-width: 992px) {
+    .header-inferior {
+        padding: 10px 3%;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+
+    .hero-inicio, .hero-final {
+        font-size: 3rem;
+    }
+
+    .hero-izquierda, .hero-derecha {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-inferior {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar {
+        width: 100%;
+        justify-content: center;
+        padding-top: 10px;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+
+    .hero-inicio, .hero-final {
+        font-size: 2.5rem;
+    }
+
+    .hero-izquierda, .hero-derecha {
+        font-size: 1.8rem;
+    }
+
+    .features {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .hero-doble-color {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .hero-color-left, .hero-color-right {
+        width: 100%;
+        padding: 10px 0;
+    }
+}

@@ -1,0 +1,72 @@
+.redes a {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  right: 40px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  z-index: 100;
+  transition: all 0.4s ease;
+  opacity: 0.95;
+}
+
+/* WhatsApp SIEMPRE VISIBLE */
+.whatsapp-float {
+  background-color: #25d366;
+  bottom: 40px;
+}
+.whatsapp-float img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Por defecto, las otras redes encima de WhatsApp pero ocultas */
+.facebook-float,
+.instagram-float,
+.tiktok-float {
+  background-color: transparent;
+  bottom: 40px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Al hacer hover sobre el contenedor .redes, se muestran en orden hacia arriba */
+.redes:hover .facebook-float {
+  bottom: 110px;
+  opacity: 1;
+  pointer-events: auto;
+}
+.redes:hover .instagram-float {
+  bottom: 180px;
+  opacity: 1;
+  pointer-events: auto;
+}
+.redes:hover .tiktok-float {
+  bottom: 250px;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Estilo para cada imagen */
+.facebook-float img {
+  width: 65px;
+  height: 65px;
+}
+.instagram-float img {
+  width: 90px;
+  height: 70px;
+}
+.tiktok-float img {
+  width: 85px;
+  height: 65px;
+}
+
+/* Hover bonito */
+.redes a:hover {
+  transform: scale(1.1);
+}
+
+
